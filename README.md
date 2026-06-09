@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi there, I'm Vicky Jaiswal 👋
+# Hi there, I'm Vicky Kumar 👋
 
 ### Backend & Distributed Systems Engineer
 
@@ -8,8 +8,8 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vicky-kumar-129216246/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white)](https://vickyjaiswal.netlify.app/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vickyjais2002@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/goat07/)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vicky.kumar.work@gmail.com)
 
 </div>
 
@@ -17,10 +17,9 @@
 
 ## 🚀 About Me
 
-- 🎓 B.Tech from **IIT Hyderabad** (Civil Engg. + CS Electives)
+- 🎓 B.Tech from **IIT Hyderabad**
 - 💼 Former **Technical Lead** at Tayog — built backend from zero to production, helped secure ~$3M funding
 - 🏗️ Designed systems serving **60+ institutions** and **1,200+ students** across India
-- 🌏 Currently based in **Tokyo, Japan** — open to SDE roles
 - 💡 Passionate about **system design**, **distributed systems**, and **scalable backends**
 - 📊 **450+ LeetCode problems** solved across DSA & System Design
 
@@ -85,9 +84,3 @@ Microservices backend generating personalized AI health insights.
 </div>
 
 ---
-
-<div align="center">
-
-*Open to SDE internships and full-time roles — especially in Japan 🇯🇵*
-
-</div>
