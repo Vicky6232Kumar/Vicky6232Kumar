@@ -9,7 +9,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vicky-kumar-129216246/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white)](https://vickyjaiswal.netlify.app/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/goat07/)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vicky.kumar.work@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kumar.vicky.work@gmail.com)
 
 </div>
 
@@ -18,7 +18,7 @@
 ## 🚀 About Me
 
 - 🎓 B.Tech from **IIT Hyderabad**
-- 💼 Former **Technical Lead** at Tayog — built backend from zero to production, helped secure ~$3M funding
+- 💼 Former **Technical Lead** at Tayog — built backend from zero to production, helped secure ~$3M funding announcement
 - 🏗️ Designed systems serving **60+ institutions** and **1,200+ students** across India
 - 💡 Passionate about **system design**, **distributed systems**, and **scalable backends**
 - 📊 **450+ LeetCode problems** solved across DSA & System Design
